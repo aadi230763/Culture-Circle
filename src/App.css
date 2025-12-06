@@ -1,0 +1,52 @@
+/* CultureCircle App Styles */
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* Remove default Vite styles that conflict with our theme */
+.logo {
+  height: auto;
+  padding: 0;
+  will-change: auto;
+  transition: none;
+}
+
+.logo:hover {
+  filter: none;
+}
+
+.logo.react:hover {
+  filter: none;
+}
+
+.card {
+  padding: 0;
+}
+
+.read-the-docs {
+  color: inherit;
+}
+
+/* Ensure smooth scrolling for the entire app */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: hsl(var(--primary) / 0.3);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: hsl(var(--primary) / 0.5);
+}
